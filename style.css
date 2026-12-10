@@ -80,11 +80,7 @@ nav a:hover,nav a.active{color:#087bc0}
 .how-grid article>span{display:flex;width:38px;height:38px;align-items:center;justify-content:center;border-radius:50%;background:#0b3264;color:#fff;font-weight:800;margin-bottom:17px}
 .how-grid h3{font-size:20px}
 @media(max-width:760px){.specialty-section,.how-section{padding:42px 6%}.specialty-grid,.how-grid{grid-template-columns:1fr;gap:12px}.specialty-item{padding:19px;gap:13px}.specialty-item h3{font-size:19px}.section-heading{margin-bottom:23px}}
-
-/* Fix: Center Specialty and How It Works headings */
-
-.specialty-section .section-heading,
-.how-section .section-heading {
+ {
     display: block;
     width: 100%;
     max-width: 850px;
